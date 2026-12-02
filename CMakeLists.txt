@@ -12,8 +12,22 @@ endif()
 find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
 
 # define cmake project
-project(breeze-app-template)
+project(mec-chassis)
 
 target_sources(app PRIVATE
     ./src/main.cpp
+    ./src/application/chassis_remote.cpp
+    ./src/application/chassis_control.cpp
+    
+    ./src/chassis/chassis_mec.cpp
+
+    ./src/remote/remote.cpp
 )
+
+target_include_directories(app PRIVATE
+    ./inc/chassis
+    ./inc/remote
+
+)
+
+#target link model

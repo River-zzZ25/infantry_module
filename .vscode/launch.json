@@ -1,0 +1,43 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "cwd": "${workspaceRoot}",
+            "executable": "./build/zephyr/zephyr.elf",
+            "name": "Debug with OpenOCD",
+            "request": "launch",
+            "type": "cortex-debug",
+            "serverpath": "/usr/local/bin/openocd",
+            "servertype": "openocd",
+            "gdbPath": "/home/zqr/breeze-workspace/breeze-sdk/toolchain/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gdb",
+            "configFiles": [
+                "${workspaceFolder}/openocd.cfg"
+            ],
+            "searchDir": [
+                "/usr/local/share/openocd/scripts"
+            ],
+            "runToEntryPoint": "main",
+            "showDevDebugOutput": "parsed",
+            // "device": "STM32H723",
+            // "svdFile": "${workspaceFolder}/../../breeze/boards/damiao/mc02/support/STM32H723.svd",
+            "device": "STM32F407",
+            "svdFile": "${workspaceFolder}/../../breeze/boards/dji/rm_typec/support/STM32F407.svd",
+            "objdumpPath": "/home/zqr/breeze-workspace/breeze-sdk/toolchain/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-objdump",
+            "rttConfig": {
+                "enabled": true,
+                "polling_interval": 10,
+                "address": "auto",
+                "decoders": [
+                    {
+                        "label": "RTT Debug",
+                        "port": 0,
+                        "type": "console"
+                    },
+                ]
+            },
+            "preLaunchCommands": [
+                "set remotetimeout 2000"
+            ],
+        }
+    ]
+}
