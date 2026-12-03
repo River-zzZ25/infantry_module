@@ -9,17 +9,3 @@
  *
  */
 #pragma once
-
-#include "chassis_remote.hpp"
-
-namespace breeze::chassis::control
-{
-
-/**
- * @brief 更新底盘电机目标值
- *
- * @param target 底盘目标
- */
-void MotorTargetUpdate(Control::Target target);
-
-} // namespace breeze::chassis::control
