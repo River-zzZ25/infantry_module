@@ -16,17 +16,19 @@ project(mec-chassis)
 
 target_sources(app PRIVATE
     ./src/main.cpp
-    ./src/application/chassis_remote.cpp
+    # ./src/application/chassis_remote.cpp
     ./src/application/chassis_control.cpp
     
-    ./src/chassis/chassis_mec.cpp
+    ./src/chassis/chassis_mecanum.cpp
 
-    ./src/remote/remote.cpp
+    # ./src/remote/remote.cpp
 )
 
 target_include_directories(app PRIVATE
     ./inc/chassis
-    ./inc/remote
+    # ./inc/remote
+
+    ./src/chassis/internal
 
 )
 

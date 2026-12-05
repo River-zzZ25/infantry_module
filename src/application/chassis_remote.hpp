@@ -11,7 +11,7 @@
 
 #pragma once
 
-#include "chassis.hpp"
+#include "config.hpp"
 #include "ramen.hpp"
 #include <drivers/remote.h>
 
